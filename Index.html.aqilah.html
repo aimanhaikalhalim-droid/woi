@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Untuk Sayang ❤️</title>
+
+<style>
+body {
+  text-align: center;
+  font-family: Arial;
+  background: #ffe6f0;
+}
+
+.page {
+  display: none;
+}
+
+.active {
+  display: block;
+}
+
+button {
+  padding: 15px 25px;
+  font-size: 18px;
+  background: pink;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+img {
+  width: 250px;
+  margin-top: 20px;
+  border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1>Hi sayang ❤️</h1>
+  <p>Ayang ada sesuatu nak tunjuk...</p>
+  <button onclick="nextPage(2)">Tekan sini</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h1>Sayanggg 😆</h1>
+  <p>Ayang serious ni...</p>
+  <button onclick="nextPage(3)">Tekan lagi</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <h1>Sikit lagiii!!! 😝</h1>
+  <p>Ready tak?</p>
+  <button onclick="nextPage(4)">Last tekan!</button>
+</div>
+
+<!-- PAGE 4 (SURPRISE) -->
+<div class="page" id="page4">
+  <h1>Butoh Hang Aqilah Afiah 💖</h1>
+  <p>Sampai bila-bila ❤️</p>
+
+  <!-- GANTI LINK GAMBAR -->
+  <img src=><img src="CREATIVE WEB DESIGN/New folder/WhatsApp Image 2026-04-28 at 10.31.31.jpeg" width="1257" height="500" alt=""/>
+
+</div>
+
+<script>
+function nextPage(pageNumber) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page' + pageNumber).classList.add('active');
+}
+</script>
+
+</body>
+</html>
